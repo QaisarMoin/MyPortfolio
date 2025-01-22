@@ -8,24 +8,11 @@ import ScrollToTop from "./Components/ScrollToTop";
 
 function App() {
   useEffect(() => {
-    // Initialize LocomotiveScroll
-    const scrollContainer = document.querySelector("[data-scroll-container]");
-    const locomotiveScroll = new LocomotiveScroll({
-      el: scrollContainer,
-      smooth: true, // Enables smooth scrolling
-    });
-
-    // Clean up LocomotiveScroll on component unmount
-    return () => {
-      locomotiveScroll.destroy();
-    };
+    // const locomotiveScroll = new LocomotiveScroll({});
   }, []);
 
   return (
-    <div
-      data-scroll-container
-      className="absolute min-w-[100vw] min-h-[100vh] overflow-hidden"
-    >
+    <div className="absolute">
       <ScrollToTop />
       <Header />
       <Outlet />

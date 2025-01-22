@@ -6,7 +6,7 @@ const Footer = () => {
   return (
     <div
       className="
-      text-white min-w-screen mt-36 relative px-9 bg-black
+      text-white min-w-screen mt-36  px-9 bg-black
     py-20 flex md:justify-center justify-start items-center md:px-9"
     >
       <div
