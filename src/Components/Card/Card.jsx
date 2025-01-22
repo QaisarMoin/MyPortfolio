@@ -3,16 +3,17 @@ import "./Card.css";
 import { Link } from "react-router-dom";
 
 const Card = ({
-  path,
+  image,
   name,
   description,
+  path = "",
   className = "",
   bg = "",
   animation,
 }) => {
   return (
     <Link
-      to={"/project-details"}
+      to={`${path}`}
       className={`mt-5 flex relative overflow-hidden rounded-[28px]
       justify-center  meer p-[5px] hover:scale-[1.04] transition-all 
       duration-300 ease-in-out  middle_div_blue_shadow ${animation}
@@ -62,7 +63,7 @@ const Card = ({
        rounded-2xl Card_hoverAnimation md:-mt-5 l "
         >
           <img
-            src={path}
+            src={image}
             alt="wwe"
             className="rounded-2xl w-[85%] md:w-[90%] lg:w-[95%]
                 md:h-[550px] min-h-[360px] min-w-[260px] 

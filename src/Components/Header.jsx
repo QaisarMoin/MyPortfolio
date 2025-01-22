@@ -17,7 +17,7 @@ const Header = () => {
         {/* Left side of Header */}
         <Link
           to={"/contact-us"}
-          className=" Header_wwe1 border-[#8b90a5] border-[1px] flex 
+          className=" Header_wwe1 border-[#8b90a5] border-[1px] flex
             items-center p-2 justify-center rounded-full font-[font5]"
         >
           ContactUs <MdArrowOutward />

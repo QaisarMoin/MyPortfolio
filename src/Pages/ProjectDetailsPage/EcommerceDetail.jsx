@@ -29,7 +29,7 @@ const ProjectDetails = () => {
         {/* Heading Portion Starts */}
         <div
           className="flex flex-col items-center justify-center min-w-[320px]
-       min-h-fit bg-re  overflow-hidden mb-5 bg-gradient-to-b 
+       min-h-fit bg-re  overflow-hidden mb-5 bg-gradient-to-b
        from-[#e5e5e5]  via-[#aeaeae] to-[#e5e5e5] p-4 title-shadow "
         >
           {/* ----------------------------------------------------------- */}
@@ -37,7 +37,7 @@ const ProjectDetails = () => {
 
           <div
             className=" font-[font4] md:text-6xl text-nowrap
-             flex flex-col Portfolioicon text-4xl rounded-2xl
+             flex flex-col Portfolioicon text-4xl rounded-2xl 
            text-center bg-transparent md:leading-8 min-w-[320px] "
           >
             {/* Page Title */}
@@ -53,7 +53,7 @@ const ProjectDetails = () => {
             <p
               className=" font-[font1] text-7xl font-semibold  
          flex Portfolioicon text-center  bg-transparent
-         mt-[-20px] tracking-wider min-w-[320px] "
+         mt-[-20px] tracking-wider min-w-[320px]"
             >
               Shop
               <span className={`font-[${font10}] text-5xl`}>$</span>

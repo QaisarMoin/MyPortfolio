@@ -4,7 +4,9 @@ import React from "react";
 import "../sample.css";
 import { ScrollTrigger } from "gsap/all";
 import Card from "../../Components/Card/Card";
-import eco from "../../assets/images/eco.png";
+import eco from "../../assets/images/EcommerceBannerFinal.png";
+import todo from "../../assets/images/todoWebsite.png";
+import blog from "../../assets/images/BlogingWebsie.png";
 import "../sample.css";
 import "./CardPage.css";
 
@@ -34,27 +36,30 @@ const Page2 = () => {
      justify-center flex-shrink gap-5 min-w-screen relative"
       >
         <Card
-          path={eco}
+          image={eco}
           name="E-Commerce"
           description="A Seamless MERN Stack E-commerce Experience!"
           bg="middle_div_blue_bg"
           className="middle_div_blue_shadow "
+          path="/project-details/ecommerce"
         />
 
         <Card
-          path={eco}
+          image={todo}
           name="E-Commerce"
           description="A Seamless MERN Stack E-commerce Experience!"
           bg="middle_div_green_bg"
           className="middle_div_green_shadow"
+          path="/project-details/todo"
         />
 
         <Card
-          path={eco}
+          image={blog}
           name="E-Commerce"
           description="A Seamless MERN Stack E-commerce Experience!"
           bg="middle_div_pink_bg"
           className="middle_div_pink_shadow"
+          path="/project-details/blogging"
         />
       </div>
     </div>

@@ -5,12 +5,12 @@ import App from "./App.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./Pages/Home/Home";
 import CardsPage from "./Pages/CardPage/CardsPage";
-import Marquees from "./Pages/MarqueePage/Marquees";
 import Information from "./Pages/InformationPage/Information_bigDevices";
 import SkillsPage from "./Pages/SkillsPage/SkillsPage";
-import ProjectDetails_bloging from "./Pages/ProjectDetailsPage/ProjectDetails_bloging";
+import EcommerceDetail from "./Pages/ProjectDetailsPage/EcommerceDetail";
+import TodoDetail from "./Pages/ProjectDetailsPage/TodoDetail";
+import BloggingDetail from "./Pages/ProjectDetailsPage/BloggingDetail";
 import ContactUsPage from "./Pages/ContactUsPage/ContactUsPage";
-import ScrollToTop from "./Components/ScrollToTop";
 
 const router = createBrowserRouter([
   {
@@ -36,8 +36,16 @@ const router = createBrowserRouter([
         element: <Information />,
       },
       {
-        path: "project-details",
-        element: <ProjectDetails_bloging />,
+        path: "project-details/ecommerce",
+        element: <EcommerceDetail />,
+      },
+      {
+        path: "project-details/blogging",
+        element: <BloggingDetail />,
+      },
+      {
+        path: "project-details/todo",
+        element: <TodoDetail />,
       },
       {
         path: "contact-us",
