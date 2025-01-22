@@ -5,7 +5,7 @@ import font10 from "../../assets/fonts/font10.woff2";
 import bloging_1 from "../../assets/images/1_bloging.avif";
 import ecom2 from "../../assets/images/ecom2.jpg";
 import ecom3 from "../../assets/images/ecom3.png";
-import todoMain from "../../assets/images/TodoWebsite.png";
+import todoMain from "../../assets/images/todoWebsite.png";
 
 const ProjectDetails = () => {
   return (
